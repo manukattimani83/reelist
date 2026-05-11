@@ -1,0 +1,85 @@
+[
+  {
+    "id": "2024-picks",
+    "name": "Editor's Picks 2024",
+    "subtitle": "What we're talking about this year",
+    "movieIds": [
+      "tt15239678",
+      "tt15398776",
+      "tt9362722",
+      "tt1517268",
+      "tt15097216",
+      "tt9603212"
+    ]
+  },
+  {
+    "id": "top-100",
+    "name": "All-Time Top 100",
+    "subtitle": "Films that defined cinema",
+    "movieIds": [
+      "tt0111161",
+      "tt0068646",
+      "tt0468569",
+      "tt0816692",
+      "tt0167260",
+      "tt0110912",
+      "tt0109830",
+      "tt0137523",
+      "tt0133093",
+      "tt6751668",
+      "tt0245429",
+      "tt0050083",
+      "tt0120737",
+      "tt0102926"
+    ]
+  },
+  {
+    "id": "nolan",
+    "name": "Christopher Nolan",
+    "subtitle": "Time, memory, obsession",
+    "movieIds": ["tt15398776", "tt0468569", "tt0816692", "tt1375666"]
+  },
+  {
+    "id": "bollywood",
+    "name": "Modern Bollywood",
+    "subtitle": "Hindi cinema, redefined",
+    "movieIds": ["tt5074352", "tt0169102", "tt8108198", "tt15097216"]
+  },
+  {
+    "id": "world-cinema",
+    "name": "World Cinema",
+    "subtitle": "Stories beyond Hollywood",
+    "movieIds": [
+      "tt6751668",
+      "tt0317248",
+      "tt15354916",
+      "tt4730038",
+      "tt7019842",
+      "tt5311514"
+    ]
+  },
+  {
+    "id": "animation-essentials",
+    "name": "Animation Essentials",
+    "subtitle": "Drawn worlds, real feelings",
+    "movieIds": ["tt0245429", "tt5311514", "tt9362722", "tt0114709"]
+  },
+  {
+    "id": "crime-classics",
+    "name": "Crime Classics",
+    "subtitle": "From boardrooms to back alleys",
+    "movieIds": [
+      "tt0068646",
+      "tt0407887",
+      "tt0099685",
+      "tt0317248",
+      "tt0102926"
+    ]
+  },
+  {
+    "id": "a24",
+    "name": "A24 Mood",
+    "subtitle": "Indie, strange, beautiful",
+    "movieIds": ["tt14209916"]
+  }
+]
